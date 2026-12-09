@@ -1,11 +1,12 @@
-نسخه Exact — تطبیق مستقیم با تصویر مرجع example(1).jpg
+Wedding Invitation — SVG revision 2
 
-روش این نسخه عمداً تغییر کرده است:
-- کل ترکیب‌بندی بصری از خود تصویر مرجع استفاده می‌کند؛ بنابراین موقعیت، اندازه و فاصله تمام نوشته‌ها، گل‌ها، قاب، تقویم و لوگوها دقیقاً مطابق نمونه باقی می‌ماند.
-- سه ناحیه نامرئی روی لوگوهای Google Maps، نشان و بلد قرار گرفته تا لینک‌ها قابل لمس باشند.
-- شمارش معکوس پویا داخل چهار کادر خالی پایین صفحه قرار می‌گیرد. ترتیب از چپ به راست: روز، ساعت، دقیقه، ثانیه.
-- فایل intro.mp4 را در assets قرار دهید.
-- فایل music.mp3 از ثانیه ۱۰ شروع می‌شود. تلاش برای پخش بی‌صدا در تعامل لمس مهر انجام می‌شود و بعد از پایان ویدئو صدا فعال می‌شود؛ در صورت محدودیت مرورگر، دکمه موسیقی نمایش داده می‌شود.
+Changes:
+1. Couple monogram SVG was reduced and shifted right to fit inside the oval frame in BACK.svg.
+2. Removed CADR.svg from countdown markup. The four countdown values are placed directly inside the four empty squares already drawn in BACK.svg.
+3. The Google Maps, Neshan, and Balad logos remain SVG images wrapped in their corresponding clickable links:
+   - Google Maps: https://maps.app.goo.gl/oipXQe1RFf6yGWnUA?g_st=atm
+   - Neshan: https://nshn.ir/88rb7tZJWB8Bft
+   - Balad: https://balad.ir/p/6TrWbSnvZuYK0L
+4. Music now starts at 0:00 and is not cut by seeking to 10 seconds. Manual resume continues from the paused position.
 
-برای انتشار در GitHub Pages، index.html و پوشه assets را در ریشه repository قرار دهید.
-این طراحی mobile-first است و تصویر مرجع با نسبت 384:2048 و عرض 100vw نمایش داده می‌شود.
+Keep index.html and assets/ together when deploying to GitHub Pages.
